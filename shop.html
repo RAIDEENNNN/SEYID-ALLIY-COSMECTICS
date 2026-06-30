@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop wholesale X-Pression, Darling and Lush hair attachments from SEYID ALLIY AMIR SERVICES LIMITED.">
+  <title>Shop Wholesale Attachments — SEYID ALLIY AMIR SERVICES LIMITED</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#171713', cream:'#F7F4ED', coral:'#F36F56', sage:'#DDE7D5', lime:'#D9F17F' },
+      fontFamily: { sans:['Manrope','sans-serif'], display:['DM Sans','sans-serif'] }
+    }}}
+  </script>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="bg-cream text-ink antialiased">
+  <header class="sticky top-0 z-50 border-b border-black/10 bg-cream/85 backdrop-blur-xl">
+    <div class="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+      <a href="index.html" class="display max-w-[300px] text-sm font-bold leading-tight sm:text-base">SEYID ALLIY AMIR <span class="text-coral">SERVICES LIMITED</span></a>
+      <nav class="hidden items-center gap-8 text-sm font-bold lg:flex">
+        <a href="index.html" class="hover:text-coral">Home</a>
+        <a href="shop.html" class="text-coral">Shop</a>
+        <a href="best-sellers.html" class="hover:text-coral">Best sellers</a>
+        <a href="dealer-portal.html" class="hover:text-coral">Dealers</a>
+        <a href="track-order.html" class="hover:text-coral">Track order</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <select data-market aria-label="Delivery market" class="hidden rounded-full border border-black/15 bg-white/70 px-3 py-2 text-xs font-bold sm:block"><option value="NG">NG · ₦</option><option value="EU">EU · €</option><option value="UK">UK · £</option></select>
+        <a href="cart.html" class="relative grid h-11 w-11 place-items-center rounded-full bg-ink text-white hover:bg-coral" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span data-cart-count class="absolute -right-1 -top-1 grid h-5 w-5 place-items-center rounded-full bg-lime text-[10px] font-bold text-ink">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="mx-auto max-w-[1440px] px-5 pb-10 pt-10 sm:px-8 lg:px-12 lg:pb-14 lg:pt-16">
+      <div class="relative overflow-hidden rounded-[2rem] bg-ink px-6 py-12 text-white sm:px-10 lg:grid lg:min-h-[420px] lg:grid-cols-[1.1fr_.9fr] lg:px-14 lg:py-14">
+        <div class="absolute -right-20 -top-28 h-80 w-80 rounded-full border-[56px] border-coral/25"></div>
+        <div class="absolute bottom-8 right-10 hidden h-28 w-28 rounded-full bg-lime/80 blur-3xl lg:block"></div>
+        <div class="relative z-10 flex flex-col justify-center">
+          <p class="text-xs font-bold uppercase tracking-[.24em] text-lime">Wholesale catalogue</p>
+          <h1 class="display mt-4 max-w-4xl text-[clamp(3rem,7vw,6.8rem)] font-semibold leading-[.88]">Premium attachments, ready to move.</h1>
+          <p class="mt-6 max-w-2xl text-base leading-7 text-white/65 sm:text-lg">Browse live stock from X-Pression, Darling and Lush. Built for salons, stylists, retailers and distributors ordering across Nigeria, the UK and Europe.</p>
+        </div>
+        <div class="relative z-10 mt-10 grid gap-3 sm:grid-cols-3 lg:mt-0 lg:self-end">
+          <div class="rounded-3xl border border-white/10 bg-white/10 p-5 backdrop-blur"><p class="text-3xl font-bold" id="count-total">—</p><p class="mt-1 text-sm text-white/55">active products</p></div>
+          <div class="rounded-3xl border border-white/10 bg-white/10 p-5 backdrop-blur"><p class="text-3xl font-bold">3</p><p class="mt-1 text-sm text-white/55">core brands</p></div>
+          <div class="rounded-3xl border border-white/10 bg-white/10 p-5 backdrop-blur"><p class="text-3xl font-bold">MOQ</p><p class="mt-1 text-sm text-white/55">trade-friendly packs</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-[1440px] px-5 pb-20 sm:px-8 lg:px-12">
+      <div class="sticky top-24 z-30 mb-8 rounded-[1.75rem] border border-black/10 bg-white/85 p-4 shadow-[0_20px_70px_rgba(0,0,0,.08)] backdrop-blur-xl">
+        <div class="grid gap-3 lg:grid-cols-[1.1fr_.85fr_auto] lg:items-center">
+          <label class="relative block">
+            <i class="fa-solid fa-magnifying-glass absolute left-5 top-1/2 -translate-y-1/2 text-black/35"></i>
+            <input id="search-input" type="search" placeholder="Search brand, style, braid, curl…" class="h-14 w-full rounded-2xl border border-black/10 bg-cream pl-12 pr-5 font-semibold outline-none focus:border-coral">
+          </label>
+          <div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <select id="category-select" class="h-14 rounded-2xl border border-black/10 bg-cream px-4 text-sm font-bold"><option value="">All styles</option><option>Braids</option><option>Twists</option><option>Crochet</option><option>Curls</option><option>Locs</option></select>
+            <select id="brand-select" class="h-14 rounded-2xl border border-black/10 bg-cream px-4 text-sm font-bold"><option value="">All brands</option><option>X-Pression</option><option>Darling</option><option>Lush</option></select>
+            <select id="sort-select" class="col-span-2 h-14 rounded-2xl border border-black/10 bg-cream px-4 text-sm font-bold sm:col-span-1"><option value="relevant">Recommended</option><option value="bestselling">Best selling</option><option value="a-z">A-Z</option><option value="z-a">Z-A</option><option value="price-low">Price low</option><option value="price-high">Price high</option></select>
+          </div>
+          <button id="clear-filters" class="h-14 rounded-2xl border border-black/10 px-5 text-sm font-bold hover:bg-ink hover:text-white">Clear</button>
+        </div>
+      </div>
+
+      <div class="mb-7 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+        <div><p class="text-xs font-bold uppercase tracking-[.2em] text-coral">Live availability</p><h2 class="display mt-2 text-4xl font-semibold">All attachments</h2></div>
+        <p id="result-count" class="rounded-full bg-white px-4 py-2 text-sm font-bold text-black/55">Loading products…</p>
+      </div>
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" id="product-grid"></div>
+      <div id="empty-state" class="hidden rounded-[2rem] bg-white p-12 text-center">
+        <p class="text-5xl">🧺</p>
+        <h3 class="display mt-5 text-3xl font-semibold">No products found</h3>
+        <p class="mx-auto mt-3 max-w-md text-black/55">Try a different brand, style or search term.</p>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/2348012345678" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-2xl text-white shadow-2xl" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <script src="catalog.js"></script><script src="site.js"></script>
+  <script>
+    let products = [];
+    let visibleProducts = [];
+
+    function card(product) {
+      const low = product.stock < 50;
+      return `
+        <article onclick="viewProduct(${product.id})" class="group cursor-pointer overflow-hidden rounded-[1.75rem] border border-black/10 bg-white shadow-[0_18px_50px_rgba(0,0,0,.06)]">
+          <div class="relative aspect-[.86] overflow-hidden bg-sage">
+            <img src="${product.image}" alt="${product.name}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-110">
+            <div class="absolute inset-x-4 top-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-white/90 px-3 py-1.5 text-[10px] font-black uppercase tracking-wider backdrop-blur">${product.brand}</span>
+              <span class="rounded-full ${low ? 'bg-coral text-white' : 'bg-ink text-white'} px-3 py-1.5 text-[10px] font-black uppercase tracking-wider">${low ? 'Low stock' : product.category}</span>
+            </div>
+          </div>
+          <div class="p-5">
+            <p class="text-xs font-bold uppercase tracking-[.18em] text-coral">${product.category}</p>
+            <h3 class="mt-2 min-h-[48px] text-lg font-extrabold leading-tight">${product.name}</h3>
+            <div class="mt-4 flex items-end justify-between gap-3">
+              <div><p class="display text-3xl font-bold">${Site.money(product.price)}</p><p class="mt-1 text-xs font-semibold text-black/45">${product.stock} available · MOQ ${product.min_order}</p></div>
+              <button onclick="event.stopPropagation(); addProduct(${product.id})" class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-ink text-white hover:bg-coral" aria-label="Add ${product.name} to cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </article>`;
+    }
+
+    function renderProducts(list) {
+      visibleProducts = list;
+      document.getElementById('product-grid').innerHTML = list.map(card).join('');
+      document.getElementById('result-count').textContent = `${list.length} product${list.length === 1 ? '' : 's'} shown`;
+      document.getElementById('empty-state').classList.toggle('hidden', list.length !== 0);
+    }
+
+    function applyFilters() {
+      const term = document.getElementById('search-input').value.trim().toLowerCase();
+      const category = document.getElementById('category-select').value;
+      const brand = document.getElementById('brand-select').value;
+      const sort = document.getElementById('sort-select').value;
+      const filtered = products.filter(p => (!term || `${p.name} ${p.brand} ${p.category} ${p.description || ''}`.toLowerCase().includes(term)) && (!category || p.category === category) && (!brand || p.brand === brand));
+      if (sort === 'bestselling') filtered.sort((a,b) => Number(b.featured || 0) - Number(a.featured || 0) || b.stock - a.stock);
+      if (sort === 'a-z') filtered.sort((a,b) => a.name.localeCompare(b.name));
+      if (sort === 'z-a') filtered.sort((a,b) => b.name.localeCompare(a.name));
+      if (sort === 'price-low') filtered.sort((a,b) => a.price - b.price);
+      if (sort === 'price-high') filtered.sort((a,b) => b.price - a.price);
+      renderProducts(filtered);
+    }
+
+    function viewProduct(id) { window.location.href = `product-detail.html?id=${id}`; }
+    function addProduct(id) { const product = products.find(p => p.id === id); Site.addToCart(product, product.min_order); }
+
+    Site.api('/products').then(data => {
+      products = data.products;
+      document.getElementById('count-total').textContent = products.length;
+      const params = new URLSearchParams(location.search);
+      const preset = params.get('category'), brand = params.get('brand');
+      if (preset) document.getElementById('category-select').value = preset;
+      if (brand) document.getElementById('brand-select').value = brand;
+      applyFilters();
+    }).catch(e => Site.toast(e.message, 'error'));
+
+    ['search-input','category-select','brand-select','sort-select'].forEach(id => document.getElementById(id).addEventListener(id === 'search-input' ? 'input' : 'change', applyFilters));
+    document.getElementById('clear-filters').onclick = () => { ['search-input','category-select','brand-select'].forEach(id => document.getElementById(id).value = ''); document.getElementById('sort-select').value = 'relevant'; applyFilters(); };
+  </script>
+</body>
+</html>

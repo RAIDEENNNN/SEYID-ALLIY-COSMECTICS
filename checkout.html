@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - SEYID ALLIY AMIR SERVICES LIMITED Wholesale</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .heading-font { font-family: 'Playfair Display', serif; }
+  </style>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="bg-zinc-950 text-white min-h-screen">
+
+  <!-- Announcement -->
+  <div class="bg-emerald-900 text-center py-3 text-sm">🚚 Free Delivery on Orders Above ₦500,000</div>
+
+  <!-- HEADER -->
+  <nav class="bg-zinc-900 sticky top-0 z-50 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <span class="text-4xl">💇🏾‍♀️</span>
+        <h1 class="max-w-xs text-base heading-font font-bold leading-tight gold">SEYID ALLIY AMIR SERVICES LIMITED</h1>
+      </div>
+      <a href="cart.html" class="text-emerald-400 hover:text-white flex items-center gap-2">
+        ← Back to Cart
+      </a>
+    </div>
+  </nav>
+
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <h1 class="text-5xl heading-font text-center mb-4 gold">Checkout</h1>
+    <p class="text-center text-emerald-100 mb-16">Complete your wholesale order</p>
+
+    <div class="grid lg:grid-cols-12 gap-12">
+      <!-- LEFT: Order Summary -->
+      <div class="lg:col-span-7">
+        <div class="bg-zinc-900 rounded-3xl p-10">
+          <h3 class="text-3xl heading-font mb-8 gold">Order Summary</h3>
+          <div id="order-items" class="space-y-10">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Delivery + Payment -->
+      <div class="lg:col-span-5">
+        <div class="bg-zinc-900 rounded-3xl p-10 sticky top-8">
+          
+          <!-- Delivery Information -->
+          <h3 class="text-3xl heading-font mb-8 gold">Delivery Information</h3>
+          <div class="space-y-6">
+            <input id="customer-name" type="text" placeholder="Business or Full Name *" class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-5">
+            <input id="customer-email" type="email" placeholder="Email Address *" class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-5">
+            <input id="customer-phone" type="tel" placeholder="Phone Number *" class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-5">
+            <textarea id="customer-address" placeholder="Full Delivery Address *" rows="4" class="w-full bg-zinc-800 border border-zinc-700 rounded-3xl px-6 py-5"></textarea>
+            
+            <div class="grid grid-cols-2 gap-6">
+              <select id="customer-state" aria-label="Delivery region" class="bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-5">
+                <option>Lagos</option>
+                <option>Abuja</option>
+                <option>Port Harcourt</option>
+                <option>Ibadan</option>
+                <option>Other Nigeria</option>
+                <option>United Kingdom</option>
+                <option>European Union</option>
+              </select>
+              <input type="text" placeholder="Landmark (Optional)" class="bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-5">
+            </div>
+          </div>
+
+          <!-- Delivery Method -->
+          <div class="mt-12">
+            <h4 class="text-lg font-semibold mb-4">Delivery Method</h4>
+            <div class="space-y-4">
+              <label class="flex items-center gap-4 bg-zinc-800 p-5 rounded-2xl cursor-pointer">
+                <input type="radio" name="delivery" value="standard" checked class="accent-emerald-500">
+                <div>
+                  <p class="font-medium">Standard Delivery</p>
+                  <p class="text-sm text-gray-400">Fee and timing confirmed for your region</p>
+                </div>
+              </label>
+              <label class="flex items-center gap-4 bg-zinc-800 p-5 rounded-2xl cursor-pointer">
+                <input type="radio" name="delivery" value="express" class="accent-emerald-500">
+                <div>
+                  <p class="font-medium">Express Delivery</p>
+                  <p class="text-sm text-emerald-400">Priority dispatch where available</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Payment -->
+          <h3 class="text-3xl heading-font mt-12 mb-8 gold">Payment Method</h3>
+          <div class="space-y-4">
+            <button data-payment="bank_transfer" onclick="selectPayment(this)" class="payment-btn w-full text-left bg-zinc-800 border-2 border-emerald-500 rounded-2xl p-6 flex items-center gap-4">
+              <span class="text-3xl">🏦</span>
+              <div>
+                <p class="font-semibold">Direct Bank Transfer</p>
+                <p class="text-sm text-gray-400">Manual confirmation (24hrs)</p>
+              </div>
+            </button>
+          </div>
+
+          <button onclick="completeOrder(this)" 
+                  class="mt-12 w-full bg-emerald-600 hover:bg-emerald-700 py-7 rounded-3xl text-2xl font-semibold transition">
+            Place Order • <span id="final-total">₦0</span>
+          </button>
+
+          <div class="flex justify-center gap-8 text-xs text-gray-400 mt-8">
+            <div>🔒 Secure Checkout</div>
+            <div>✓ Stock validated</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-black py-16 text-center text-gray-400">
+    <p>© 2026 SEYID ALLIY AMIR SERVICES LIMITED • Lagos, Nigeria</p>
+  </footer>
+
+  <script src="catalog.js"></script><script src="site.js"></script>
+  <script>
+    let cart = Site.cart();
+    let paymentMethod = 'bank_transfer';
+
+    function renderOrderSummary() {
+      const container = document.getElementById('order-items');
+      let subtotal = 0;
+
+      container.innerHTML = '';
+      cart.forEach(item => {
+        const total = item.price * item.quantity;
+        subtotal += total;
+        container.innerHTML += `
+          <div class="flex gap-6 border-b border-zinc-700 pb-8 last:border-0 last:pb-0">
+            <div class="flex-1">
+              <h4 class="font-semibold">${item.name}</h4>
+              <p class="text-emerald-400">Qty: ${item.quantity}</p>
+            </div>
+            <p class="font-bold text-right">${Site.money(total)}</p>
+          </div>
+        `;
+      });
+
+      document.getElementById('final-total').textContent = Site.money(subtotal);
+    }
+
+    function selectPayment(btn) {
+      document.querySelectorAll('.payment-btn').forEach(b => b.classList.remove('border-emerald-500'));
+      btn.classList.add('border-emerald-500');
+      paymentMethod = btn.dataset.payment;
+    }
+
+    async function completeOrder(button) {
+      if (cart.length === 0) {
+        return Site.toast("Your cart is empty", 'error');
+      }
+      const payload = {
+        customer: { name: document.getElementById('customer-name').value, email: document.getElementById('customer-email').value, phone: document.getElementById('customer-phone').value, address: document.getElementById('customer-address').value, state: document.getElementById('customer-state').value },
+        items: cart.map(x => ({product_id:x.product_id, quantity:x.quantity})),
+        delivery_method: document.querySelector('input[name="delivery"]:checked').value,
+        payment_method: paymentMethod
+      };
+      button.disabled = true; button.textContent = 'Creating order…';
+      try {
+        const order = await Site.api('/orders', {method:'POST', body:JSON.stringify(payload)});
+        localStorage.removeItem('seyid_cart'); localStorage.setItem('seyid_last_order', JSON.stringify(order));
+        window.location.href = `order-confirmation.html?reference=${order.reference}`;
+      } catch (e) { Site.toast(e.message, 'error'); button.disabled=false; button.innerHTML=`Place Order • <span id="final-total">${document.getElementById('final-total').textContent}</span>`; }
+    }
+
+    // Initialize
+    renderOrderSummary();
+  </script>
+</body>
+</html>

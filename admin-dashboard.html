@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Dashboard - SEYID ALLIY AMIR SERVICES LIMITED</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .heading-font { font-family: 'Playfair Display', serif; }
+    .sidebar-link {
+      transition: all 0.3s;
+    }
+    .sidebar-link.active {
+      background-color: #27272a;
+      color: #fcd34d;
+      border-left: 4px solid #fcd34d;
+    }
+  </style>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="bg-zinc-950 text-white">
+
+  <div class="flex min-h-screen">
+
+    <!-- SIDEBAR -->
+    <div class="w-72 bg-black border-r border-zinc-800 p-6 flex flex-col">
+      <div class="flex items-center gap-3 mb-12">
+        <span class="text-4xl">💇🏾‍♀️</span>
+        <h1 class="max-w-40 text-sm heading-font font-bold leading-tight text-amber-300">SEYID ALLIY AMIR SERVICES LIMITED</h1>
+        <span class="text-xs bg-red-500 text-white px-3 py-1 rounded-full font-bold">ADMIN</span>
+      </div>
+
+      <nav class="flex-1 space-y-1">
+        <a href="admin-dashboard.html" class="sidebar-link active flex items-center gap-4 px-6 py-4 rounded-2xl">
+          <i class="fas fa-chart-line"></i> Dashboard
+        </a>
+        <a href="admin-product.html" class="sidebar-link flex items-center gap-4 px-6 py-4 hover:bg-zinc-900 rounded-2xl transition">
+          <i class="fas fa-box"></i> Products
+        </a>
+        <a href="#recent-orders" class="sidebar-link flex items-center gap-4 px-6 py-4 hover:bg-zinc-900 rounded-2xl transition">
+          <i class="fas fa-shopping-bag"></i> Orders
+        </a>
+        <a href="#dealers" class="sidebar-link flex items-center gap-4 px-6 py-4 hover:bg-zinc-900 rounded-2xl transition">
+          <i class="fas fa-users"></i> Dealers
+        </a>
+        <a href="admin-product.html" class="sidebar-link flex items-center gap-4 px-6 py-4 hover:bg-zinc-900 rounded-2xl transition">
+          <i class="fas fa-warehouse"></i> Inventory
+        </a>
+        <a href="#stats" class="sidebar-link flex items-center gap-4 px-6 py-4 hover:bg-zinc-900 rounded-2xl transition">
+          <i class="fas fa-chart-bar"></i> Analytics
+        </a>
+      </nav>
+
+      <div class="mt-auto pt-8 border-t border-zinc-800">
+        <a href="index.html" class="flex items-center gap-3 text-gray-400 hover:text-white transition">
+          <i class="fas fa-arrow-left"></i> Back to Website
+        </a>
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="flex-1 p-8 lg:p-12">
+
+      <div class="flex justify-between items-center mb-10">
+        <div>
+          <h1 class="text-4xl heading-font">Owner Dashboard</h1>
+          <p id="dashboard-date" class="text-emerald-400">Live business overview</p>
+        </div>
+        <div class="flex items-center gap-4">
+          <input type="text" placeholder="Search orders, products..." 
+                 class="bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-3 w-80 focus:outline-none focus:border-amber-300">
+          <button class="bg-zinc-900 hover:bg-zinc-800 px-6 py-3 rounded-2xl">
+            <i class="fas fa-bell"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div id="stats" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-zinc-900 rounded-3xl p-8">
+          <div class="flex justify-between">
+            <div>
+              <p class="text-gray-400">Total Revenue</p>
+              <p id="stat-revenue" class="text-5xl font-bold text-amber-300 mt-4">—</p>
+            </div>
+            <i class="fas fa-naira-sign text-4xl text-amber-300/30"></i>
+          </div>
+          <p class="text-gray-400 text-sm mt-2">Confirmed order value</p>
+        </div>
+
+        <div id="dealers" class="bg-zinc-900 rounded-3xl p-8">
+          <div class="flex justify-between">
+            <div>
+              <p class="text-gray-400">Active Dealers</p>
+              <p id="stat-dealers" class="text-5xl font-bold mt-4">—</p>
+            </div>
+            <i class="fas fa-users text-4xl text-emerald-400/30"></i>
+          </div>
+          <p class="text-gray-400 text-sm mt-2">Registered trade accounts</p>
+        </div>
+
+        <div class="bg-zinc-900 rounded-3xl p-8">
+          <div class="flex justify-between">
+            <div>
+              <p class="text-gray-400">Pending Orders</p>
+              <p id="stat-orders" class="text-5xl font-bold text-yellow-400 mt-4">—</p>
+            </div>
+            <i class="fas fa-clock text-4xl text-yellow-400/30"></i>
+          </div>
+          <p class="text-yellow-400 text-sm mt-2">Requires attention</p>
+        </div>
+
+        <div class="bg-zinc-900 rounded-3xl p-8">
+          <div class="flex justify-between">
+            <div>
+              <p class="text-gray-400">Low Stock Items</p>
+              <p id="stat-stock" class="text-5xl font-bold text-red-400 mt-4">—</p>
+            </div>
+            <i class="fas fa-exclamation-triangle text-4xl text-red-400/30"></i>
+          </div>
+          <p class="text-red-400 text-sm mt-2">Restock needed</p>
+        </div>
+      </div>
+
+      <!-- Recent Orders -->
+      <div id="recent-orders" class="mt-12 bg-zinc-900 rounded-3xl p-8">
+        <div class="flex justify-between items-center mb-8">
+          <h3 class="text-2xl font-semibold">Recent Orders</h3>
+          <span class="text-sm text-gray-400">Latest database activity</span>
+        </div>
+        
+        <table class="w-full">
+          <thead>
+            <tr class="text-left text-gray-400 border-b border-zinc-700">
+              <th class="pb-6">Order ID</th>
+              <th class="pb-6">Dealer</th>
+              <th class="pb-6">Amount</th>
+              <th class="pb-6">Date</th>
+              <th class="pb-6">Status</th>
+            </tr>
+          </thead>
+          <tbody id="recent-orders-body" class="divide-y divide-zinc-700 text-sm"><tr><td colspan="5" class="py-10 text-center text-gray-400">Loading orders…</td></tr></tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="catalog.js"></script><script src="site.js"></script><script>document.getElementById('dashboard-date').textContent=`Live overview · ${new Intl.DateTimeFormat('en-NG',{dateStyle:'full'}).format(new Date())}`;Site.api('/admin/summary',{headers:{'X-Admin-Key':'seyid-admin'}}).then(s=>{document.getElementById('stat-revenue').textContent=Site.money(s.revenue);document.getElementById('stat-dealers').textContent=s.dealers;document.getElementById('stat-orders').textContent=s.pending_orders;document.getElementById('stat-stock').textContent=s.low_stock;document.getElementById('recent-orders-body').innerHTML=s.recent_orders.length?s.recent_orders.map(o=>`<tr class="hover:bg-zinc-800"><td class="py-6 font-mono">${o.reference}</td><td class="py-6">${o.customer_name}</td><td class="py-6 text-amber-300 font-medium">${Site.money(o.total)}</td><td class="py-6 text-gray-400">${new Date(o.created_at*1000).toLocaleDateString('en-NG')}</td><td class="py-6"><span class="capitalize bg-emerald-900 text-emerald-400 px-4 py-1.5 rounded-full text-xs">${o.status}</span></td></tr>`).join(''):'<tr><td colspan="5" class="py-10 text-center text-gray-400">No orders yet.</td></tr>'}).catch(e=>Site.toast(e.message,'error'))</script>
+</body>
+</html>

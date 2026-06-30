@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+hairavana.db-wal
+hairavana.db-shm

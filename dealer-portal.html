@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dealer Portal - SEYID ALLIY AMIR SERVICES LIMITED</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .heading-font { font-family: 'Playfair Display', serif; }
+    .left-panel {
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), 
+                  url('https://images.unsplash.com/photo-1610030469983-c6be4d2c8f3d?w=1200') center/cover;
+    }
+  </style>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body class="bg-zinc-950 min-h-screen">
+
+  <!-- CONSISTENT NAV -->
+  <nav class="bg-zinc-900 px-8 py-6 flex justify-between items-center sticky top-0 z-50">
+    <div class="flex items-center gap-3">
+      <span class="text-4xl">💇🏾‍♀️</span>
+      <h1 class="max-w-xs text-base heading-font font-bold leading-tight text-amber-300">SEYID ALLIY AMIR SERVICES LIMITED</h1>
+    </div>
+    <div class="hidden md:flex items-center gap-10 text-lg">
+      <a href="index.html" class="hover:text-amber-300 transition">Home</a>
+      <a href="shop.html" class="hover:text-amber-300 transition">Shop</a>
+      <a href="dealer-portal.html" class="text-amber-300 font-semibold">Dealers</a>
+      <a href="track-order.html" class="hover:text-amber-300 transition">Track Order</a>
+    </div>
+  </nav>
+
+  <div class="flex min-h-[calc(100vh-80px)]">
+
+    <!-- LEFT BRANDING PANEL -->
+    <div class="left-panel hidden lg:flex w-5/12 text-white flex-col justify-between p-12">
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="text-5xl">💇🏾‍♀️</span>
+          <h1 class="max-w-md text-2xl heading-font font-bold leading-tight">SEYID ALLIY AMIR SERVICES LIMITED</h1>
+        </div>
+        <p class="text-amber-300 mt-2 text-lg">WHOLESALE HAIR & BEAUTY</p>
+      </div>
+
+      <div class="space-y-8">
+        <div>
+          <h2 class="text-4xl heading-font leading-tight">Your wholesale attachment<br>supply account.</h2>
+          <p class="mt-6 text-emerald-100 text-lg">Order authentic X-Pression, Darling and Lush products with trade pricing and account support.</p>
+        </div>
+
+        <div class="flex gap-12 text-sm">
+          <div>
+            <div class="text-amber-300 font-bold text-3xl">500+</div>
+            <div class="text-emerald-100">Active Dealers</div>
+          </div>
+          <div>
+            <div class="text-amber-300 font-bold text-3xl">24/7</div>
+            <div class="text-emerald-100">Support</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-emerald-300">Trusted by salons across Nigeria</p>
+      </div>
+    </div>
+
+    <!-- RIGHT CONTENT PANEL -->
+    <div class="flex-1 bg-white text-zinc-900 flex items-center justify-center p-6 md:p-12">
+
+      <div class="w-full max-w-md">
+
+        <!-- Mobile Logo -->
+        <div class="lg:hidden flex items-center gap-3 mb-10">
+          <span class="text-4xl">💇🏾‍♀️</span>
+          <h1 class="text-3xl heading-font">SEYID ALLIY AMIR SERVICES LIMITED</h1>
+        </div>
+
+        <h2 class="text-3xl heading-font font-bold mb-2">Dealer Portal</h2>
+        <p class="text-gray-600 mb-10">Trade access for salons, stylists and attachment retailers</p>
+
+        <!-- Tabs -->
+        <div class="flex border-b mb-10">
+          <button onclick="switchTab(0)" id="tab-register" 
+                  class="flex-1 pb-5 text-center font-semibold border-b-2 border-amber-400 text-amber-600">Register</button>
+          <button onclick="switchTab(1)" id="tab-login" 
+                  class="flex-1 pb-5 text-center font-semibold text-gray-500">Login</button>
+        </div>
+
+        <!-- REGISTRATION FORM -->
+        <div id="register-form">
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" id="business-name" placeholder="Business Name *" class="border border-gray-300 rounded-2xl px-6 py-5 w-full focus:outline-none focus:border-amber-400">
+            <input type="text" id="cac" placeholder="CAC Number" class="border border-gray-300 rounded-2xl px-6 py-5 w-full focus:outline-none focus:border-amber-400">
+          </div>
+
+          <input type="text" id="owner-name" placeholder="Owner Full Name *" class="border border-gray-300 rounded-2xl px-6 py-5 w-full mt-5 focus:outline-none focus:border-amber-400">
+          
+          <div class="grid grid-cols-2 gap-4 mt-5">
+            <input type="tel" id="phone" placeholder="Phone Number *" class="border border-gray-300 rounded-2xl px-6 py-5 w-full focus:outline-none focus:border-amber-400">
+            <select id="state" class="border border-gray-300 rounded-2xl px-6 py-5 w-full focus:outline-none focus:border-amber-400">
+              <option value="">State *</option>
+              <option>Lagos</option>
+              <option>Abuja</option>
+              <option>Oyo</option>
+              <option>Kano</option>
+              <option>Rivers</option>
+            </select>
+          </div>
+
+          <input type="email" id="email" placeholder="Business Email *" class="border border-gray-300 rounded-2xl px-6 py-5 w-full mt-5 focus:outline-none focus:border-amber-400">
+
+          <div class="relative mt-5">
+            <input type="password" id="password" placeholder="Create Strong Password *" class="border border-gray-300 rounded-2xl px-6 py-5 w-full focus:outline-none focus:border-amber-400">
+            <button onclick="togglePassword()" class="absolute right-6 top-5 text-gray-400"><i class="fas fa-eye"></i></button>
+          </div>
+
+          <button onclick="registerDealer()" 
+                  class="w-full bg-emerald-700 hover:bg-emerald-800 text-white py-6 rounded-3xl mt-10 font-semibold text-lg transition">
+            Register as Dealer
+          </button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <div id="login-form" class="hidden">
+          <input id="login-email" type="email" placeholder="Email Address" class="border border-gray-300 rounded-2xl px-6 py-5 w-full focus:outline-none focus:border-amber-400">
+          <input id="login-password" type="password" placeholder="Password" class="border border-gray-300 rounded-2xl px-6 py-5 w-full mt-5 focus:outline-none focus:border-amber-400">
+
+          <div class="flex justify-between text-sm mt-6">
+            <label class="flex items-center gap-2"><input type="checkbox" class="accent-amber-500"> Remember me</label>
+            <a href="contact.html" class="text-amber-600 hover:underline">Need login help?</a>
+          </div>
+
+          <button onclick="loginDealer()" 
+                  class="w-full bg-emerald-700 hover:bg-emerald-800 text-white py-6 rounded-3xl mt-10 font-semibold text-lg transition">
+            Login to Dashboard
+          </button>
+        </div>
+
+        <p class="text-center text-sm text-gray-500 mt-10">
+          Already have an account? 
+          <span onclick="switchTab(1)" class="text-amber-600 cursor-pointer hover:underline">Login here</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="catalog.js"></script><script src="site.js"></script>
+  <script>
+    function switchTab(n) {
+      document.getElementById('register-form').classList.toggle('hidden', n === 1);
+      document.getElementById('login-form').classList.toggle('hidden', n === 0);
+    }
+
+    function togglePassword() {
+      const pass = document.getElementById('password');
+      const icon = pass.parentElement.querySelector('i');
+      if (pass.type === 'password') {
+        pass.type = 'text';
+        icon.classList.replace('fa-eye', 'fa-eye-slash');
+      } else {
+        pass.type = 'password';
+        icon.classList.replace('fa-eye-slash', 'fa-eye');
+      }
+    }
+
+    async function registerDealer() {
+      const payload={business_name:document.getElementById('business-name').value, cac:document.getElementById('cac').value, owner_name:document.getElementById('owner-name').value, phone:document.getElementById('phone').value, state:document.getElementById('state').value, email:document.getElementById('email').value, password:document.getElementById('password').value};
+      try { await Site.api('/dealers/register',{method:'POST',body:JSON.stringify(payload)}); Site.toast('Application received — we will review it shortly'); switchTab(1); document.getElementById('login-email').value=payload.email; }
+      catch(e){ Site.toast(e.message,'error'); }
+    }
+
+    async function loginDealer() {
+      try { const data=await Site.api('/dealers/login',{method:'POST',body:JSON.stringify({email:document.getElementById('login-email').value,password:document.getElementById('login-password').value})}); localStorage.setItem('seyid_session',JSON.stringify(data)); window.location.href='client-dashboard.html'; }
+      catch(e){ Site.toast(e.message,'error'); }
+    }
+
+    // Default to Register tab
+    switchTab(0);
+  </script>
+</body>
+</html>
